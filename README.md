@@ -1,4 +1,4 @@
-# AI Agent Harness: Meaning, Evolution, Pipeline, and Use Cases
+# AI Agent Harness: Meaning, Evolution, Pipeline, and Use Case
 
 **Scope:** This is about the *agent harness* concept in AI, not Harness Inc. The summary reflects public research and documentation available on December 1, 2026.
 
